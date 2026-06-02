@@ -1,0 +1,22 @@
+/* barra de navegação  */
+nav{
+    /* distribui elementos*/
+    display: flex;
+    /* troca cor do backgroubd */
+    background-color: rgb(31, 31, 189);
+    /* troca a cor */
+    color: azure;
+    /* deixa itens no centro */
+    justify-content: center;
+    /* deixa no centro */
+    align-items: center;
+}
+/* corpo da pagina */
+body{
+    /* deixa a marge 0 */
+    margin: 0;
+    /* distancia entre as palavras */
+    padding: 0;
+    /* fontes */
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
